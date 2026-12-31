@@ -31,6 +31,11 @@ La réplication est caractéristique du monde vivant, de l'ADN aux cellules et a
   <ul style="list-style-type:disc;">
 
    <li>
+<a href="https://arxiv.org/abs/2612.43711">Efficiency-accuracy trade-off in template copying</a>,
+<b>A. Genthon</b>, C. D. Modes, S. W. Grill, F. Jülicher, <i>arXiv:2612.43711</i> (2026)
+   </li>
+   
+   <li>
 <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.068402">Non Equilibrium Transitions in a Template Copying Ensemble</a>,
 <b>A. Genthon</b>, C. D. Modes, F. Jülicher, S. W. Grill, <i>Phys. Rev. Lett.</i> (2025)
    </li>

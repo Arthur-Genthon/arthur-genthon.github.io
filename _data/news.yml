@@ -1,3 +1,9 @@
+- date: "27/12/26"
+  en: >-
+  	[Preprint]("https://arxiv.org/abs/2612.43711") alert: New results on efficiency-accuracy trade-offs in biological template copying! 
+  fr: >-
+   	Alerte [preprint]("https://arxiv.org/abs/2612.43711"): Nouveaux résultats sur les compromis efficacité-précision de la copie de templates biologiques! 
+   	   	
 - date: "05-06/10/26"
   en: >-
     I will be presenting brand new results on biological template copying accuracy and energetic efficiency
@@ -13,14 +19,14 @@
   fr: >-
     Je donnerai deux présentations, sur le contrôle de la taille et l'évolution quantitative, à la [14th European Conference on Mathematical & Theoretical Biology](https://ecmtb2026.org/) à Graz en Autriche !
 
-- date: "01/05/26"
-  en: >-
-    I'm starting a new postdoc with
-    [Pieter Rein ten Wolde](https://www.amolf.nl/research-groups/information-in-matter/biochemical-networks/)
-    in [AMOLF](https://amolf.nl/)!
-  fr: >-
-    Je commence un nouveau postdoc avec [Pieter Rein ten Wolde](https://amolf.nl/research-groups/biochemical-networks)
-    à [AMOLF](https://amolf.nl/) !
+# - date: "01/05/26"
+#   en: >-
+#     I'm starting a new postdoc with
+#     [Pieter Rein ten Wolde](https://www.amolf.nl/research-groups/information-in-matter/biochemical-networks/)
+#     in [AMOLF](https://amolf.nl/)!
+#   fr: >-
+#     Je commence un nouveau postdoc avec [Pieter Rein ten Wolde](https://amolf.nl/research-groups/biochemical-networks)
+#     à [AMOLF](https://amolf.nl/) !
 
 # - date: "08/01/26"
 #  en: >-
